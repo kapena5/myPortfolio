@@ -1,0 +1,16 @@
+{
+  "name": "che-schumacher-portfolio",
+  "private": true,
+  "description": "Static portfolio site for www.cheschumacher.com",
+  "scripts": {
+    "start": "node tests/support/server.mjs",
+    "test": "playwright test",
+    "test:update-snapshots": "playwright test --update-snapshots"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "cheerio": "1.2.0",
+    "gsap": "3.10.4"
+  }
+}
