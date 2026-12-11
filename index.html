@@ -1,234 +1,189 @@
 <!DOCTYPE html>
-<html>
-   <head>
-      <!-- Google tag (gtag.js) -->
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJD9Z3C1QW"></script>
-      <script>
-         window.dataLayer = window.dataLayer || [];
-         function gtag(){dataLayer.push(arguments);}
-         gtag('js', new Date());
-         
-         gtag('config', 'G-PJD9Z3C1QW');
-      </script>
-      <link href="css/style.css" type="text/css" rel="stylesheet">
-      <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@400;500&family=Prata&display=swap" rel="stylesheet">
-      <link rel="icon" href="images/logo.png">
-      <title>Che</title>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   </head>
-   <body>
-      <!--Navigation-->
-      <header>
-         <nav class="nav-bar">
-          <div class="logos">
-            <a href="index.html" class="logoContainer">
-              <img src="images/icons/logo.png" alt="main-logo" class="logo"/>
-              <img src="images/icons/logo_hover.png" alt="main-logo" class="logo-top"/>
-              </a>
-          </div>
-            <ul class="nav-menu">
-               <li class="nav-item">
-                  <a href="#" class="nav-link">Home</a>
-               </li>
-               <li class="nav-item">
-                  <a href="#" class="nav-link">Projects</a>
-                  <div class="projects-content">
-                    <a href="pages/steward.html">Steward</a>
-                    <a href="pages/wild_heart_sanctuary.html">Wild Heart Sanctuary</a>
-                    <!-- <a href="#">Streamers</a> -->
-                  </div>
-               </li>
-               <!-- <li class="nav-item">
-                  <a href="#" class="nav-link">Other</a>
-               </li> -->
-            </ul>
-            <ul class="social-media-links">
-               <li class="nav-item nav-item-social">
-                  <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/che-schumacher-69677623/" class="nav-link social-container">
-                  <img src="images/icons/linkedin.png" class="icon">
-                  <img src="images/icons/linkedin_hover.png" class="icon-top">
-                  </a>
-               </li>
-               <li class="nav-item nav-item-social">
-                  <a target="_blank" rel="noopener noreferrer" href="https://github.com/kapena5?tab=repositories" class="nav-link social-container">
-                  <img src="images/icons/github.png" class="icon">
-                  <img src="images/icons/github_hover.png" class="icon-top">
-                  </a>
-               </li>
-               <li class="nav-item nav-item-social">
-                  <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/che_venture/" class="nav-link social-container">
-                  <img src="images/icons/instagram.png" class="icon">
-                  <img src="images/icons/instagram_hover.png" class="icon-top">
-                  </a>
-               </li>
-            </ul>
-            <div class="hamburger">
-               <span class="bar"></span>
-               <span class="bar"></span>
-               <span class="bar"></span>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Che Schumacher | UX/UI Designer</title>
+    <meta name="description" content="Portfolio of Che Schumacher, a UX/UI designer with a background in software quality engineering and web development.">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJD9Z3C1QW"></script>
+    <script src="js/analytics.js"></script>
+
+    <link rel="icon" href="images/icons/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Prata&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header>
+      <nav class="nav-bar" aria-label="Main">
+        <a href="index.html" class="logo-link" aria-label="Che Schumacher, home">
+          <img src="images/icons/logo.png" alt="" class="logo">
+          <img src="images/icons/logo_hover.png" alt="" class="logo logo-hover">
+        </a>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item nav-item-dropdown">
+            <a href="#projects" class="nav-link">Projects</a>
+            <div class="projects-content">
+              <a href="pages/steward.html">Steward</a>
+              <a href="pages/wild_heart_sanctuary.html">Wild Heart Sanctuary</a>
             </div>
-         </nav>
-      </header>
-      <!--Hero-->
+          </li>
+        </ul>
+        <ul class="social-media-links">
+          <li class="nav-item-social">
+            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/che-schumacher-69677623/" class="social-link" aria-label="LinkedIn (opens in a new tab)">
+              <img src="images/icons/linkedin.png" alt="" class="icon">
+              <img src="images/icons/linkedin_hover.png" alt="" class="icon icon-hover">
+            </a>
+          </li>
+          <li class="nav-item-social">
+            <a target="_blank" rel="noopener noreferrer" href="https://github.com/kapena5?tab=repositories" class="social-link" aria-label="GitHub (opens in a new tab)">
+              <img src="images/icons/github.png" alt="" class="icon">
+              <img src="images/icons/github_hover.png" alt="" class="icon icon-hover">
+            </a>
+          </li>
+          <li class="nav-item-social">
+            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/che_venture/" class="social-link" aria-label="Instagram (opens in a new tab)">
+              <img src="images/icons/instagram.png" alt="" class="icon">
+              <img src="images/icons/instagram_hover.png" alt="" class="icon icon-hover">
+            </a>
+          </li>
+        </ul>
+        <button type="button" class="hamburger" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
       <section class="hero">
-         <div class="content">
-            <img src="images/hero2.PNG" class="heroPic">
-            <h2 class="heroText">Great design should be centered around human behavior</h2>
-            <a href="docs/2022CheResume.pdf" download class="resumeButton">
-              <button class="btn-primary">Resume</button>
-              </a>
-         </div>
+        <div class="home-hero">
+          <img src="images/home/hero.png" alt="Black and white portrait of Che Schumacher" class="home-hero-img">
+          <h1 class="home-hero-text">Great design should be centered around human behavior</h1>
+          <a href="docs/2022CheResume.pdf" download class="btn-primary home-hero-resume">Resume</a>
+        </div>
       </section>
-      <div class="banner">
-         <img src="images/gradient.png" class="heroFooter">
-         <div class="clouds">
-            <img src="images/cloud1.png" style="--i:1;">
-            <img src="images/cloud2.png" style="--i:2;">
-            <img src="images/cloud3.png" style="--i:3;">
-            <img src="images/cloud4.png" style="--i:4;">
-            <img src="images/cloud5.png" style="--i:5;">
-         </div>
+      <div class="banner" aria-hidden="true">
+        <img src="images/banner/gradient.png" alt="" class="banner-gradient">
+        <div class="clouds">
+          <img src="images/banner/cloud-1.png" alt="" style="--i:1;">
+          <img src="images/banner/cloud-2.png" alt="" style="--i:2;">
+          <img src="images/banner/cloud-3.png" alt="" style="--i:3;">
+          <img src="images/banner/cloud-4.png" alt="" style="--i:4;">
+          <img src="images/banner/cloud-5.png" alt="" style="--i:5;">
+        </div>
       </div>
-      <!--About-->
-      <section class="about section">
-         <h1 class="aboutHeader revealUp">About</h1>
-         <div class="aboutContainer container">
-            <img src="images/kauai_1.jpg" class="kauaiImg">
-            <div class="text">
-               <p>Aloha! My name is Che Schumacher and I'm a native Hawaiian tech professional. 
-                  I'm a UX/UI Designer with a background in software quality assurance and software development.
-                  Over the years I have come to recognize more and more my passion for good design. 
-                  I'm constantly thinking about 
-                  "Will the end user successfully complete their task in an efficient manner?"
-               </p>
-            </div>
-         </div>
+
+      <!-- About -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 class="title-xl revealUp" id="about-title">About</h2>
+        <div class="container about">
+          <img src="images/home/kauai.jpg" alt="Beach and green sea cliffs on the coast of Kauaʻi" class="about-img">
+          <div class="about-text">
+            <p>Aloha! My name is Che Schumacher and I'm a native Hawaiian tech professional.
+              I'm a UX/UI Designer with a background in software quality assurance and software development.
+              Over the years I have come to recognize more and more my passion for good design.
+              I'm constantly thinking about
+              "Will the end user successfully complete their task in an efficient manner?"
+            </p>
+          </div>
+        </div>
       </section>
-      <!--Skills-->
-      <section class="skills section">
-         <h1 class="skillsHeader revealUp">Skills</h1>
-         <div class="skillsContainer container">
-            <div class="wireframing skillsCard">
-               <img src="images/skills_accessibility.jpeg" class="skillsImg">
-               <h4>Accessibility</h4>
-            </div>
-            <div class="prototyping skillsCard">
-               <img src="images/skills_prototyping.jpeg" class="skillsImg">
-               <h4>Prototyping</h4>
-            </div>
-            <div class="softwareQe skillsCard">
-               <img src="images/skills_quality.jpeg" class="skillsImg">
-               <h4>Software Quality Engineering</h4>
-            </div>
-            <div class="uiDesign skillsCard">
-               <img src="images/skills_uiDesign.jpeg" class="skillsImg">
-               <h4>UI Design</h4>
-            </div>
-            <div class="userResearch skillsCard">
-               <img src="images/skills_userResearch.jpeg" class="skillsImg">
-               <h4>User Research</h4>
-            </div>
-            <div class="webDevelopment skillsCard">
-               <img src="images/skills_webDevelopment.jpeg" class="skillsImg">
-               <h4>Web Development</h4>
-            </div>
-            <div class="wireframing skillsCard">
-               <img src="images/skills_wireframing.jpeg" class="skillsImg">
-               <h4>Wireframing</h4>
-            </div>
-         </div>
-         </div>
+
+      <!-- Skills -->
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 class="title-xl revealUp" id="skills-title">Skills</h2>
+        <ul class="container skills">
+          <li class="skill-card">
+            <img src="images/skills/accessibility.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">Accessibility</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/prototyping.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">Prototyping</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/quality-engineering.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">Software Quality Engineering</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/ui-design.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">UI Design</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/user-research.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">User Research</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/web-development.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">Web Development</h3>
+          </li>
+          <li class="skill-card">
+            <img src="images/skills/wireframing.jpg" alt="" class="skill-img">
+            <h3 class="title-sm">Wireframing</h3>
+          </li>
+        </ul>
       </section>
-      <!--Projects-->
-      <section class="projects section">
-         <h1 class="projectsHeader revealUp">Projects</h1>
-         <div class="projectsContainer container">
-            <div>
-               <img src="images/steward.png" class="stewardImg projectsImg">
-            </div>
-            <div class="stewardContent">
-               <h4>Steward App Design</h4>
-               <p>What are you sipping? That is the question when using this new app called Steward.
+
+      <!-- Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 class="title-xl revealUp" id="projects-title">Projects</h2>
+        <div class="container projects">
+          <article class="project">
+            <img src="images/projects/steward/cover.png" alt="Steward app home screen asking “What are you sipping?” with tea, coffee and alcohol options" class="project-img">
+            <div class="project-content">
+              <h3 class="title-sm">Steward App Design</h3>
+              <p>What are you sipping? That is the question when using this new app called Steward.
                 As a beverage journaling app, anyone from the typical beverage drinker
                 to a wine connoisseur can note down their drinking experiences for future reference.
-               </p>
-               <a href="pages/steward.html">
-                  <button class="btn-primary">View</button>
-               </a>
+              </p>
+              <a href="pages/steward.html" class="btn-primary">View<span class="visually-hidden"> the Steward case study</span></a>
             </div>
-            <div>
-               <img src="images/wildHeartSantuary/iPhone 13 Pro.png" class="wildHeartImg projectsImg">
-            </div>
-            <div class="wildHeartContent">
-               <h4>Wild Heart Sanctuary</h4>
-               <p>Horses have such a positive aura about them. Those at the Wild Heart Sanctuary 
+          </article>
+          <article class="project project-reversed">
+            <img src="images/projects/wild-heart-sanctuary/cover.png" alt="Redesigned Wild Heart Sanctuary home page on a phone, with a “Donate now!” call to action" class="project-img">
+            <div class="project-content">
+              <h3 class="title-sm">Wild Heart Sanctuary</h3>
+              <p>Horses have such a positive aura about them. Those at the Wild Heart Sanctuary
                 help rescued and wild mustangs live a prosperous life. Come learn more about
                 the website redesign that would help streamline their donation process and more.
-               </p>
-               <a href="pages/wild_heart_sanctuary.html">
-                  <button class="btn-primary">View</button>
-               </a>
+              </p>
+              <a href="pages/wild_heart_sanctuary.html" class="btn-primary">View<span class="visually-hidden"> the Wild Heart Sanctuary case study</span></a>
             </div>
-            <!-- <img src="images/streamersStoryboard.jpg" class="streamersImg projectsImg">
-            <div class="streamersContent">
-               <h4>Streamers App Design</h4>
-               <p>I bet you have subscribed to at least one streaming service.
-                Have you ever felt that there were so many to keep track of?
-                You are not alone. You would be able to track all your subscribtions
-                in one place which helps to find a new show you heard about recently
-                or just want to know how much you are spending across all platforms.
-               </p>
-               <button class="btn-primary">View</button>
-            </div> -->
-         </div>
+          </article>
+        </div>
       </section>
 
-      <!--Contact-->
-      <div class="contactBackground">
-      <section class="contact section">
-         <h1 class="contactHeader revealUp">Contact</h1>
-         <div class="contactContainer container">
-          <div class="contact-content">
-            <p>You can email me at che.schumacher@gmail.com for any inquiries!</p>
+      <!-- Contact -->
+      <div class="contact-background">
+        <section class="section" id="contact" aria-labelledby="contact-title">
+          <h2 class="title-xl revealUp contact-title" id="contact-title">Contact</h2>
+          <div class="container contact">
+            <p>You can email me at <a href="mailto:che.schumacher@gmail.com" class="text-link">che.schumacher@gmail.com</a> for any inquiries!</p>
             <a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/badges/1058cb54-3d06-4a31-8084-9c990832874a/public_url">
-               <img src="images/ux-ui-bootcamp-program.png" class="bootcampImg">
-             </a>
+              <img src="images/home/ux-ui-bootcamp-badge.png" alt="University of Utah UX/UI Bootcamp Program badge (view on Credly, opens in a new tab)" class="badge-img">
+            </a>
           </div>
-
-          <!-- <form id="fcf-form-id" class="fcf-form-class" method="post" action="php/contact.php">
-            <label for="Name" class="fcf-label">Your name</label>
-            <div class="fcf-input-group">
-                <input type="text" id="Name" name="Name" class="fcf-form-control" required>
-            </div>
-        <div class="fcf-form-group">
-            <label for="Email" class="fcf-label">Your email address</label>
-            <div class="fcf-input-group">
-                <input type="email" id="Email" name="Email" class="fcf-form-control" required>
-            </div>
-        <div class="fcf-form-group">
-            <label for="Message" class="fcf-label">Your message</label>
-            <div class="fcf-input-group">
-                <textarea id="Message" name="Message" class="fcf-form-control" rows="6" maxlength="3000" required></textarea>
-            </div>
-        </div>
-        <div class="fcf-form-group">
-            <button type="submit" id="fcf-button" class="btn-primary fcf-btn fcf-btn-primary fcf-btn-lg fcf-btn-block">Send</button>
-        </div>
-        </div> -->
-      </section>
+        </section>
       </div>
+    </main>
 
-      
-      <!--Footer-->
-      <footer>
-         <div class="nav-bar footer">
-          <a>© Copyright 2022 - Che Schumacher</a>
-         </div>
-      </footer>
-      
-      <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
-      <script src="js/index.js"></script>
-   </body>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2022–<span data-current-year>2026</span> Che Schumacher</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>

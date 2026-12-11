@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Tooling
+node_modules/
+test-results/
+playwright-report/
