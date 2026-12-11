@@ -1,7 +1,5 @@
 // Shared helpers for the test suite.
-import { readFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test as base, expect } from '@playwright/test';
 
@@ -10,31 +8,12 @@ export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 /** Every HTML page on the site, as paths relative to the repo root. */
 export const PAGES = ['index.html', 'pages/steward.html', 'pages/wild_heart_sanctuary.html'];
 
-const require = createRequire(import.meta.url);
-const gsapDir = dirname(require.resolve('gsap/package.json'));
-const GSAP = {
-  'gsap.min.js': readFileSync(join(gsapDir, 'dist/gsap.min.js')),
-  'ScrollTrigger.min.js': readFileSync(join(gsapDir, 'dist/ScrollTrigger.min.js')),
-};
-
 /**
- * Keeps tests hermetic: the GSAP CDN scripts are served from node_modules
- * (same pinned version) and every other third-party request (analytics,
- * Google Fonts) is answered with an empty response.
- *
- * Pass `{ gsap: false }` to simulate the CDN being unreachable.
+ * Keeps tests hermetic: every third-party request (analytics, Google Fonts)
+ * is answered with an empty response.
  */
-export async function routeExternal(page, { gsap = true } = {}) {
-  await page.route(/^https?:\/\/(?!localhost[:/])/, (route) => {
-    const url = route.request().url();
-    const file = Object.keys(GSAP).find((name) => url.endsWith('/' + name));
-    if (file) {
-      return gsap
-        ? route.fulfill({ body: GSAP[file], contentType: 'text/javascript' })
-        : route.abort();
-    }
-    return route.fulfill({ status: 204, body: '' });
-  });
+export async function routeExternal(page) {
+  await page.route(/^https?:\/\/(?!localhost[:/])/, (route) => route.fulfill({ status: 204, body: '' }));
 }
 
 /**

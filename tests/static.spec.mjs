@@ -146,11 +146,9 @@ test('every image in images/ is used by a page', () => {
 
 test('images stay within the size budget', () => {
   const BUDGET = 2 * 1024 * 1024;
-  // Known exception: the animated hero GIF (see README "Roadmap").
-  const EXCEPTIONS = new Set(['images/projects/wild-heart-sanctuary/hero.gif']);
   const oversized = walk(join(ROOT, 'images'))
     .map((file) => ({ file: relative(ROOT, file).split('\\').join('/'), size: statSync(file).size }))
-    .filter(({ file, size }) => size > BUDGET && !EXCEPTIONS.has(file))
+    .filter(({ size }) => size > BUDGET)
     .map(({ file, size }) => `${file} (${(size / 1024 / 1024).toFixed(1)} MB)`);
   expect(oversized).toEqual([]);
 });
@@ -163,10 +161,48 @@ test('file and folder names are web-safe', () => {
   expect(bad).toEqual([]);
 });
 
-test('the resume download exists', () => {
-  const $ = load('index.html');
-  const href = $('a[download]').attr('href');
-  expect(href).toMatch(/\.pdf$/);
-  expect(existsSync(join(ROOT, href))).toBe(true);
-  expect(dirname(href)).toBe('docs');
+test('every page links to the resume PDF', () => {
+  for (const page of PAGES) {
+    const $ = load(page);
+    const hrefs = $('a[href$=".pdf"]').map((_, el) => resolveLocal(page, $(el).attr('href'))).get();
+    expect(hrefs.length, page).toBeGreaterThan(0);
+    for (const href of hrefs) {
+      expect(dirname(href)).toBe('docs');
+      expect(existsSync(join(ROOT, href)), href).toBe(true);
+    }
+  }
+});
+
+test('case study images link to an enlargeable copy of themselves', () => {
+  for (const page of PAGES.filter((p) => p.startsWith('pages/'))) {
+    const $ = load(page);
+    const zooms = $('a.zoom');
+    expect(zooms.length, page).toBeGreaterThan(0);
+    zooms.each((_, el) => {
+      const img = $(el).find('img');
+      expect(img.length).toBe(1);
+      expect($(el).attr('href')).toBe(img.attr('src'));
+    });
+    expect($('dialog.lightbox').length, page).toBe(1);
+  }
+});
+
+test('no unfinished placeholders ship to the live site', () => {
+  for (const page of PAGES) {
+    // Comments are fine (they hold notes for later); visible text is not.
+    const $ = load(page);
+    const text = $('body').text();
+    expect(text, page).not.toMatch(/\[[A-Z][A-Z ,'.]+\]|lorem ipsum|TODO/i);
+  }
+});
+
+test('images declare their size so the page does not jump while loading', () => {
+  for (const page of PAGES) {
+    const $ = load(page);
+    const missing = $('img[src]')
+      .filter((_, el) => !$(el).attr('width') || !$(el).attr('height'))
+      .map((_, el) => $(el).attr('src'))
+      .get();
+    expect(missing, page).toEqual([]);
+  }
 });
