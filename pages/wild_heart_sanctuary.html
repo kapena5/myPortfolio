@@ -4,8 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wild Heart Sanctuary Redesign | Che Schumacher</title>
-    <meta name="description" content="UX case study: redesigning the Wild Heart Sanctuary website to simplify its donation flow.">
-    <script>document.documentElement.classList.add('js');</script>
+    <meta name="description" content="UX case study: redesigning the Wild Heart Sanctuary website so supporters can donate through one clear flow.">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJD9Z3C1QW"></script>
@@ -14,225 +13,219 @@
     <link rel="icon" href="../images/icons/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Prata&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
     <link href="../css/style.css" rel="stylesheet">
   </head>
   <body>
-    <!-- Navigation -->
-    <header>
-      <nav class="nav-bar" aria-label="Main">
-        <a href="../index.html" class="logo-link" aria-label="Che Schumacher, home">
-          <img src="../images/icons/logo.png" alt="" class="logo">
-          <img src="../images/icons/logo_hover.png" alt="" class="logo logo-hover">
-        </a>
-        <ul class="nav-menu" id="nav-menu">
-          <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
-          <li class="nav-item nav-item-dropdown">
-            <a href="../index.html#projects" class="nav-link">Projects</a>
-            <div class="projects-content">
-              <a href="steward.html">Steward</a>
-              <a href="wild_heart_sanctuary.html" aria-current="page">Wild Heart Sanctuary</a>
-            </div>
-          </li>
-        </ul>
-        <ul class="social-media-links">
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/che-schumacher-69677623/" class="social-link" aria-label="LinkedIn (opens in a new tab)">
-              <img src="../images/icons/linkedin.png" alt="" class="icon">
-              <img src="../images/icons/linkedin_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://github.com/kapena5?tab=repositories" class="social-link" aria-label="GitHub (opens in a new tab)">
-              <img src="../images/icons/github.png" alt="" class="icon">
-              <img src="../images/icons/github_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/che_venture/" class="social-link" aria-label="Instagram (opens in a new tab)">
-              <img src="../images/icons/instagram.png" alt="" class="icon">
-              <img src="../images/icons/instagram_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-        </ul>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="../index.html" class="wordmark">Che Schumacher</a>
         <button type="button" class="hamburger" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
           <span class="bar"></span>
           <span class="bar"></span>
           <span class="bar"></span>
         </button>
-      </nav>
+        <nav class="site-nav" id="nav-menu" aria-label="Main">
+          <a href="../index.html#work" class="nav-link">Work</a>
+          <a href="../index.html#about" class="nav-link">About</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+          <a href="../docs/2022CheResume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-small">Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <!-- Hero -->
-      <section class="hero">
-        <div class="case-hero">
-          <img src="../images/projects/wild-heart-sanctuary/hero.gif" alt="Animated walkthrough of the redesigned Wild Heart Sanctuary mobile site" class="case-hero-img">
-          <div class="case-hero-text">
-            <h1 class="title-lg">Wild Heart Sanctuary Redesign</h1>
-            <p>Wild Heart Sanctuary is all about helping wild and rescued mustangs live a fulfilling life.</p>
-          </div>
-        </div>
+    <main id="main">
+      <!-- Title -->
+      <section class="container case-header" aria-labelledby="case-title">
+        <a href="../index.html#work" class="back-link"><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow">Case study · Website redesign</p>
+        <h1 class="case-title" id="case-title">Wild Heart Sanctuary</h1>
+        <p class="case-dek">Redesigning a mustang sanctuary's website so supporters can give money or time through one clear donation flow.</p>
       </section>
-      <div class="banner" aria-hidden="true">
-        <img src="../images/banner/gradient.png" alt="" class="banner-gradient">
-        <div class="clouds">
-          <img src="../images/banner/cloud-1.png" alt="" style="--i:1;">
-          <img src="../images/banner/cloud-2.png" alt="" style="--i:2;">
-          <img src="../images/banner/cloud-3.png" alt="" style="--i:3;">
-          <img src="../images/banner/cloud-4.png" alt="" style="--i:4;">
-          <img src="../images/banner/cloud-5.png" alt="" style="--i:5;">
+
+      <div class="container">
+        <div class="case-hero tint-sage">
+          <div class="browser-frame">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="../images/projects/wild-heart-sanctuary/final-desktop.png" alt="Redesigned Wild Heart Sanctuary desktop home page" width="842" height="2000">
+          </div>
+          <img src="../images/projects/wild-heart-sanctuary/cover.png" alt="Redesigned home page on a phone" class="case-hero-phone" width="429" height="865">
         </div>
       </div>
 
-      <!-- Overview -->
-      <section class="section" aria-labelledby="overview-title">
-        <h2 class="title-md revealUp" id="overview-title">Overview</h2>
-        <div class="container overview">
-          <div class="overview-team">
-            <h3 class="title-sm">Team</h3>
-            <ul class="team">
-              <li class="person-card">
-                <img src="../images/projects/wild-heart-sanctuary/team-che.png" alt="" class="person-img">
-                <p>Che</p>
-              </li>
-              <li class="person-card">
-                <img src="../images/projects/wild-heart-sanctuary/team-christian.png" alt="" class="person-img">
-                <p>Christian</p>
-              </li>
-              <li class="person-card">
-                <img src="../images/projects/wild-heart-sanctuary/team-sergey.png" alt="" class="person-img">
-                <p>Sergey</p>
-              </li>
-            </ul>
+      <!-- Summary -->
+      <section class="container case-summary" aria-label="Project summary">
+        <dl class="facts">
+          <!-- Add your role and the timeline here, e.g.
+          <div><dt>My role</dt><dd>UX researcher &amp; UI designer</dd></div>
+          <div><dt>Timeline</dt><dd>3 weeks</dd></div>
+          -->
+          <div>
+            <dt>Team</dt>
+            <dd class="team">
+              <span class="avatars">
+                <img src="../images/projects/wild-heart-sanctuary/team-che.png" alt="" width="554" height="554">
+                <img src="../images/projects/wild-heart-sanctuary/team-christian.png" alt="" width="554" height="554">
+                <img src="../images/projects/wild-heart-sanctuary/team-sergey.png" alt="" width="554" height="554">
+              </span>
+              Che, Christian, Sergey
+            </dd>
           </div>
-          <div class="overview-problem">
-            <h3 class="title-sm">Problem Statement</h3>
-            <p>Wild Heart Sanctuary has a confusing and outdated website
-              that leads users to abandon the site prematurely
-              and as a result the donation flow suffers.
-            </p>
+          <div>
+            <dt>Tools</dt>
+            <dd>Figma, FigJam, Miro, Mural, Photoshop, Google Suite, Zoom</dd>
           </div>
-          <div class="overview-tools">
-            <h3 class="title-sm">Tools Used</h3>
-            <ul>
-              <li>Figma</li>
-              <li>FigJam</li>
-              <li>Google Suite</li>
-              <li>Mural</li>
-              <li>Miro</li>
-              <li>Photoshop</li>
-              <li>Zoom</li>
-            </ul>
+        </dl>
+
+        <div class="problem-outcome">
+          <div class="statement">
+            <h2 class="statement-label">The problem</h2>
+            <p class="statement-text">A confusing, outdated website led visitors to leave early, and the donation flow suffered.</p>
+          </div>
+          <div class="statement statement-accent">
+            <h2 class="statement-label">The outcome</h2>
+            <p class="statement-text">Several donation paths became one, with the Donate button front and center.</p>
           </div>
         </div>
-      </section>
-      <hr>
 
-      <!-- Research -->
-      <section class="section" aria-labelledby="research-title">
-        <h2 class="title-md revealUp" id="research-title">Research</h2>
-        <div class="container case-row">
-          <img src="../images/projects/wild-heart-sanctuary/research-donations.png" alt="Survey results on how often people donate to nonprofits" class="case-img case-img-h400">
-          <img src="../images/projects/wild-heart-sanctuary/research-donations-general.png" alt="Survey results on how people prefer to donate" class="case-img case-img-h400">
-          <div class="case-text">
-            <p>30 people were surveyed, usability tests were conducted on the current website with
-              5 different people and feedback from the owner of the organization
-              was obtained.
-            </p>
-            <p>The survey helped us get an idea of how people donate to nonprofits and what
-              their habits are around it.
-            </p>
-            <p>The usability tests and owner feedback gave us an idea of what the
-              most challenging parts of the current website were. The donation
-              flow was identified as a huge problem for the site as there
-              were varying flows for visitors to the site to donate and
-              each had their own mechanism for retrieving the donation.
-            </p>
+        <ul class="stats">
+          <li><span class="stat-value">30</span> people surveyed about how they donate to nonprofits</li>
+          <li><span class="stat-value">5</span> usability tests on the existing website</li>
+          <li><span class="stat-value">1</span> donation flow, replacing several separate ones</li>
+        </ul>
+      </section>
+
+      <!-- 01 Research -->
+      <section class="case-section" aria-labelledby="research-title">
+        <div class="prose">
+          <p class="step-label">01 · Research</p>
+          <h2 class="case-section-title" id="research-title">Too many ways to give meant nobody finished</h2>
+          <p>We surveyed 30 people, ran usability tests on the current website with 5 participants, and gathered feedback from the sanctuary's owner. The survey showed how people donate to nonprofits and what their habits are around it.</p>
+          <p>The usability tests and owner feedback pointed to the hardest part of the site: there were several flows for donating, and each had its own way of collecting the donation.</p>
+          <blockquote class="insight">Key insight: the donation flow, split across several separate paths, was the biggest problem on the site.</blockquote>
+        </div>
+        <figure class="figure figure-wide">
+          <div class="figure-grid">
+            <a href="../images/projects/wild-heart-sanctuary/research-donations.png" class="zoom figure-panel">
+              <img src="../images/projects/wild-heart-sanctuary/research-donations.png" alt="Survey chart: how often people donate to nonprofits" width="1206" height="559" loading="lazy">
+            </a>
+            <a href="../images/projects/wild-heart-sanctuary/research-donations-general.png" class="zoom figure-panel">
+              <img src="../images/projects/wild-heart-sanctuary/research-donations-general.png" alt="Survey chart: how people prefer to donate" width="888" height="897" loading="lazy">
+            </a>
           </div>
-        </div>
+          <figcaption>Survey results: donation frequency and preferred ways to give.</figcaption>
+        </figure>
       </section>
-      <hr>
 
-      <!-- User Persona -->
-      <section class="section" aria-labelledby="persona-title">
-        <h2 class="title-md revealUp" id="persona-title">User Persona</h2>
-        <div class="container case-row">
-          <img src="../images/projects/wild-heart-sanctuary/user-persona.png" alt="User persona card for Lauren Diaz, a horse lover who wants to donate money or time" class="case-img case-img-h500">
-          <p class="case-text">
-            Based on the user research conducted we were able to come up with Lauren Diaz,
-            our user persona. She loves horses and wants to contribute what she can to
-            help where there is a need, whether it be a monetary donation or a donation
-            of her time. She also likes being active outdoors and always focuses on her
-            emotional and mindful well-being.
-          </p>
+      <!-- 02 Persona -->
+      <section class="case-section" aria-labelledby="persona-title">
+        <div class="prose">
+          <p class="step-label">02 · Persona &amp; storyboard</p>
+          <h2 class="case-section-title" id="persona-title">Meet Lauren Diaz</h2>
+          <p>Lauren loves horses and wants to contribute where there's a need, whether with a monetary donation or her time. She likes being active outdoors and focuses on her emotional and mindful well-being.</p>
         </div>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/wild-heart-sanctuary/user-persona.png" class="zoom">
+            <img src="../images/projects/wild-heart-sanctuary/user-persona.png" alt="Persona card for Lauren Diaz with goals, habits, pain points and demographics" width="1920" height="1080" loading="lazy">
+          </a>
+          <figcaption>User persona built from our survey and usability test findings.</figcaption>
+        </figure>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/wild-heart-sanctuary/storyboard.png" class="zoom figure-panel">
+            <img src="../images/projects/wild-heart-sanctuary/storyboard.png" alt="Illustrated storyboard of a visitor discovering the sanctuary and donating" width="2400" height="1563" loading="lazy">
+          </a>
+          <figcaption>Storyboard of Lauren's journey from discovering the sanctuary to donating.</figcaption>
+        </figure>
       </section>
-      <hr>
 
-      <!-- Storyboard -->
-      <section class="section" aria-labelledby="storyboard-title">
-        <h2 class="title-md revealUp" id="storyboard-title">Storyboard</h2>
-        <div class="container case-row">
-          <img src="../images/projects/wild-heart-sanctuary/storyboard.png" alt="Illustrated storyboard of a visitor discovering the sanctuary and donating" class="case-img case-img-h700">
+      <!-- 03 Wireframes -->
+      <section class="case-section" aria-labelledby="wireframes-title">
+        <div class="prose">
+          <p class="step-label">03 · Wireframes &amp; testing</p>
+          <h2 class="case-section-title" id="wireframes-title">Mobile first, one path to donate</h2>
+          <p>We started with a mobile-first wireframe to capture the most important elements, then used our research to design a single donation flow. After testing the wireframe with users, we iterated on it to create a high fidelity prototype.</p>
+          <!-- Worth adding: what changed between test rounds, and why. -->
         </div>
-      </section>
-      <hr>
-
-      <!-- Wireframe -->
-      <section class="section" aria-labelledby="wireframe-title">
-        <h2 class="title-md revealUp" id="wireframe-title">Wireframe</h2>
-        <div class="container case-row">
-          <img src="../images/projects/wild-heart-sanctuary/wireframe-low-fi.png" alt="Low fidelity mobile wireframe of the redesigned site" class="case-img case-img-h700">
-          <p class="case-text">
-            We started with a basic wireframe to get the general layout of things.
-            We started with a mobile first design to capture the most important
-            elements. Using the data collected from our user research we were able
-            to put together a better donation flow.
-          </p>
-        </div>
-      </section>
-      <hr>
-
-      <!-- Testing -->
-      <section class="section" aria-labelledby="testing-title">
-        <h2 class="title-md revealUp" id="testing-title">Testing</h2>
-        <div class="container case-row">
-          <img src="../images/projects/wild-heart-sanctuary/prototype-high-fi.png" alt="High fidelity prototype screens of the redesigned site" class="case-img case-img-h700">
-          <p class="case-text">
-            After we did some user testing of the basic wireframe we iterated
-            on the design to create a high fidelity prototype.
-          </p>
-        </div>
-      </section>
-      <hr>
-
-      <!-- Conclusion -->
-      <section class="section" aria-labelledby="conclusion-title">
-        <h2 class="title-md revealUp" id="conclusion-title">Conclusion</h2>
-        <div class="container case-column">
-          <div class="case-row">
-            <img src="../images/projects/wild-heart-sanctuary/final-desktop.png" alt="Full desktop page of the redesigned Wild Heart Sanctuary site" class="case-img case-img-h600 case-img-padded">
-            <img src="../images/projects/wild-heart-sanctuary/final-mobile.png" alt="Full mobile page of the redesigned Wild Heart Sanctuary site" class="case-img case-img-h600 case-img-padded">
+        <figure class="figure figure-wide">
+          <div class="figure-grid">
+            <a href="../images/projects/wild-heart-sanctuary/wireframe-low-fi.png" class="zoom figure-panel figure-panel-tall">
+              <img src="../images/projects/wild-heart-sanctuary/wireframe-low-fi.png" alt="Low fidelity mobile wireframe" width="659" height="890" loading="lazy">
+            </a>
+            <a href="../images/projects/wild-heart-sanctuary/prototype-high-fi.png" class="zoom figure-panel figure-panel-tall">
+              <img src="../images/projects/wild-heart-sanctuary/prototype-high-fi.png" alt="High fidelity prototype screens" width="806" height="898" loading="lazy">
+            </a>
           </div>
-          <div class="case-row">
-            <p class="case-text">With the research, testing and prototyping we did, we were able to come up with a great design to
-              help improve the goal of creating an efficient workflow for making donations. The new site is
-              a lot more fluid and visually connecting. Making the donation button front and center, and removing the different
-              workflows for donation and making it one, really makes the process easier for contributors to the sanctuary.
-            </p>
-          </div>
+          <figcaption>Left: low fidelity wireframe. Right: high fidelity prototype after testing.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 04 Final design -->
+      <section class="case-section" aria-labelledby="final-title">
+        <div class="prose">
+          <p class="step-label">04 · Final design</p>
+          <h2 class="case-section-title" id="final-title">One clear call to action</h2>
+          <p>The donation button sits front and center on every screen and leads to a single flow, on desktop and on mobile.</p>
+          <!-- A screenshot of the original site would make this a strong before/after comparison. -->
         </div>
+        <figure class="figure figure-wide">
+          <div class="figure-grid figure-grid-final">
+            <a href="../images/projects/wild-heart-sanctuary/final-desktop.png" class="zoom figure-panel figure-panel-tall tint-sage">
+              <img src="../images/projects/wild-heart-sanctuary/final-desktop.png" alt="Full desktop page of the redesigned site" width="842" height="2000" loading="lazy">
+            </a>
+            <a href="../images/projects/wild-heart-sanctuary/final-mobile.png" class="zoom figure-panel figure-panel-tall tint-sage">
+              <img src="../images/projects/wild-heart-sanctuary/final-mobile.png" alt="Full mobile page of the redesigned site" width="390" height="2965" loading="lazy">
+            </a>
+          </div>
+          <figcaption>The redesigned home page on desktop and mobile. Select an image to see the full page.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 05 Reflection -->
+      <section class="case-section" aria-labelledby="reflection-title">
+        <div class="prose">
+          <p class="step-label">05 · Reflection</p>
+          <h2 class="case-section-title" id="reflection-title">What I learned</h2>
+          <p>With the research, testing and prototyping we did, we came up with a design that makes donating efficient. The new site is more fluid and visually connected, and removing the competing donation workflows makes the process much easier for contributors to the sanctuary.</p>
+          <!-- Worth adding: what you would test or build next, and what you'd do differently. -->
+        </div>
+      </section>
+
+      <!-- Next project -->
+      <section class="container next-project-section" aria-label="Next case study">
+        <a href="steward.html" class="next-project">
+          <span class="next-project-media tint-mist">
+            <img src="../images/projects/steward/cover.png" alt="" width="391" height="668" loading="lazy">
+          </span>
+          <span class="next-project-body">
+            <span class="meta-label">Next case study</span>
+            <span class="next-project-title">Steward</span>
+            <span class="next-project-text">A beverage journaling app for tea, coffee and alcohol tasting enthusiasts.</span>
+          </span>
+          <span class="text-cta" aria-hidden="true">Read case study →</span>
+        </a>
       </section>
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-      <p>© 2022–<span data-current-year>2026</span> Che Schumacher</p>
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>© 2022–<span data-current-year>2026</span> Che Schumacher</p>
+        <ul class="inline-links">
+          <li><a href="mailto:che.schumacher@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/che-schumacher-69677623/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/kapena5?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+    <dialog class="lightbox" aria-label="Enlarged image">
+      <button type="button" class="lightbox-close" aria-label="Close">×</button>
+      <img alt="">
+    </dialog>
+
     <script src="../js/main.js"></script>
   </body>
 </html>

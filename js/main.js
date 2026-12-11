@@ -1,18 +1,14 @@
 /*
  * Site-wide behaviour, shared by every page.
  *   1. Mobile navigation (hamburger) toggle
- *   2. Scroll-reveal animation for section headings (GSAP + ScrollTrigger)
+ *   2. Image lightbox on case study pages
  *   3. Current year in the footer
  *
- * Each page's <head> adds the `js` class to <html> before render, which is what
- * hides `.revealUp` headings until they animate in. If the animation library is
- * unavailable, or the visitor prefers reduced motion, that class is removed so
- * the headings are simply shown.
+ * Everything here is an enhancement: without JavaScript the navigation is
+ * still reachable on wide screens, and image links open the full image.
  */
 (function () {
   'use strict';
-
-  var root = document.documentElement;
 
   // ---- 1. Mobile navigation ------------------------------------------------
   function initNavigation() {
@@ -46,39 +42,42 @@
     });
   }
 
-  // ---- 2. Scroll-reveal headings ---------------------------------------------
-  function initReveal() {
-    var reducedMotion =
-      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reducedMotion || !window.gsap || !window.ScrollTrigger) {
-      root.classList.remove('js'); // show headings without animating them
-      return;
-    }
+  // ---- 2. Lightbox ------------------------------------------------------------
+  function initLightbox() {
+    var dialog = document.querySelector('.lightbox');
+    if (!dialog || typeof dialog.showModal !== 'function') return; // links open the image instead
 
-    var gsap = window.gsap;
-    gsap.registerPlugin(window.ScrollTrigger);
+    var image = dialog.querySelector('img');
+    var close = dialog.querySelector('.lightbox-close');
 
-    function animateIn(elem) {
-      gsap.fromTo(
-        elem,
-        { y: -60, autoAlpha: 0 },
-        { duration: 1.25, y: 0, autoAlpha: 1, ease: 'back', overwrite: 'auto' }
-      );
-    }
-    function fadeOut(elem) {
-      gsap.fromTo(elem, { autoAlpha: 1 }, { autoAlpha: 0, overwrite: 'auto' });
-    }
-
-    gsap.utils.toArray('.revealUp').forEach(function (elem) {
-      window.ScrollTrigger.create({
-        trigger: elem,
-        start: 'top 90%',
-        end: 'bottom 10%',
-        onEnter: function () { animateIn(elem); },
-        onLeave: function () { fadeOut(elem); },
-        onEnterBack: function () { animateIn(elem); },
-        onLeaveBack: function () { fadeOut(elem); },
+    document.querySelectorAll('a.zoom').forEach(function (link) {
+      var thumb = link.querySelector('img');
+      link.setAttribute('aria-label', 'Enlarge image: ' + (thumb ? thumb.alt : ''));
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        image.src = link.getAttribute('href');
+        image.alt = thumb ? thumb.alt : '';
+        dialog.showModal();
+        dialog.scrollTop = 0;
+        close.focus();
       });
+    });
+
+    close.addEventListener('click', function () {
+      dialog.close();
+    });
+    // Clicking the dark backdrop (outside the dialog box) closes it.
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog) {
+        var box = dialog.getBoundingClientRect();
+        var inside =
+          event.clientX >= box.left && event.clientX <= box.right &&
+          event.clientY >= box.top && event.clientY <= box.bottom;
+        if (!inside) dialog.close();
+      }
+    });
+    dialog.addEventListener('close', function () {
+      image.removeAttribute('src');
     });
   }
 
@@ -90,6 +89,6 @@
   }
 
   initNavigation();
+  initLightbox();
   initFooterYear();
-  initReveal();
 })();

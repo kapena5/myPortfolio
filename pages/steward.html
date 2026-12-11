@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Steward App Design | Che Schumacher</title>
     <meta name="description" content="UX case study: designing Steward, a beverage journaling app for tea, coffee and alcohol tasting enthusiasts.">
-    <script>document.documentElement.classList.add('js');</script>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJD9Z3C1QW"></script>
@@ -14,216 +13,212 @@
     <link rel="icon" href="../images/icons/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Prata&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Prata&display=swap" rel="stylesheet">
     <link href="../css/style.css" rel="stylesheet">
   </head>
   <body>
-    <!-- Navigation -->
-    <header>
-      <nav class="nav-bar" aria-label="Main">
-        <a href="../index.html" class="logo-link" aria-label="Che Schumacher, home">
-          <img src="../images/icons/logo.png" alt="" class="logo">
-          <img src="../images/icons/logo_hover.png" alt="" class="logo logo-hover">
-        </a>
-        <ul class="nav-menu" id="nav-menu">
-          <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
-          <li class="nav-item nav-item-dropdown">
-            <a href="../index.html#projects" class="nav-link">Projects</a>
-            <div class="projects-content">
-              <a href="steward.html" aria-current="page">Steward</a>
-              <a href="wild_heart_sanctuary.html">Wild Heart Sanctuary</a>
-            </div>
-          </li>
-        </ul>
-        <ul class="social-media-links">
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/che-schumacher-69677623/" class="social-link" aria-label="LinkedIn (opens in a new tab)">
-              <img src="../images/icons/linkedin.png" alt="" class="icon">
-              <img src="../images/icons/linkedin_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://github.com/kapena5?tab=repositories" class="social-link" aria-label="GitHub (opens in a new tab)">
-              <img src="../images/icons/github.png" alt="" class="icon">
-              <img src="../images/icons/github_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-          <li class="nav-item-social">
-            <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/che_venture/" class="social-link" aria-label="Instagram (opens in a new tab)">
-              <img src="../images/icons/instagram.png" alt="" class="icon">
-              <img src="../images/icons/instagram_hover.png" alt="" class="icon icon-hover">
-            </a>
-          </li>
-        </ul>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="../index.html" class="wordmark">Che Schumacher</a>
         <button type="button" class="hamburger" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
           <span class="bar"></span>
           <span class="bar"></span>
           <span class="bar"></span>
         </button>
-      </nav>
+        <nav class="site-nav" id="nav-menu" aria-label="Main">
+          <a href="../index.html#work" class="nav-link">Work</a>
+          <a href="../index.html#about" class="nav-link">About</a>
+          <a href="../index.html#contact" class="nav-link">Contact</a>
+          <a href="../docs/2022CheResume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-small">Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <!-- Hero -->
-      <section class="hero">
-        <div class="case-hero">
-          <img src="../images/projects/steward/cover.png" alt="Steward app home screen asking “What are you sipping?” with tea, coffee and alcohol options" class="case-hero-img">
-          <div class="case-hero-text">
-            <h1 class="title-lg">Steward App Design</h1>
-            <p>As a drink journaling app, you are able to document your experiences
-              with various drinks you love.
-            </p>
-          </div>
-        </div>
+    <main id="main">
+      <!-- Title -->
+      <section class="container case-header" aria-labelledby="case-title">
+        <a href="../index.html#work" class="back-link"><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow">Case study · Mobile app</p>
+        <h1 class="case-title" id="case-title">Steward</h1>
+        <p class="case-dek">A drink journaling app that helps tea, coffee and alcohol tasting enthusiasts remember what they tasted, where they tasted it, and what they noticed.</p>
       </section>
-      <div class="banner" aria-hidden="true">
-        <img src="../images/banner/gradient.png" alt="" class="banner-gradient">
-        <div class="clouds">
-          <img src="../images/banner/cloud-1.png" alt="" style="--i:1;">
-          <img src="../images/banner/cloud-2.png" alt="" style="--i:2;">
-          <img src="../images/banner/cloud-3.png" alt="" style="--i:3;">
-          <img src="../images/banner/cloud-4.png" alt="" style="--i:4;">
-          <img src="../images/banner/cloud-5.png" alt="" style="--i:5;">
+
+      <div class="container">
+        <div class="case-hero tint-mist">
+          <div class="browser-frame">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="../images/projects/steward/info-site.png" alt="Home page of the Steward info site" width="1440" height="886">
+          </div>
+          <img src="../images/projects/steward/cover.png" alt="Steward app home screen asking “What are you sipping?” with tea, coffee and alcohol options" class="case-hero-phone" width="391" height="668">
         </div>
       </div>
 
-      <!-- Overview -->
-      <section class="section" aria-labelledby="overview-title">
-        <h2 class="title-md revealUp" id="overview-title">Overview</h2>
-        <div class="container overview">
-          <div class="overview-team">
-            <h3 class="title-sm">Team</h3>
-            <ul class="team">
-              <li class="person-card"><p>Che</p></li>
-              <li class="person-card"><p>Goran</p></li>
-              <li class="person-card"><p>Amanda</p></li>
-            </ul>
+      <!-- Summary -->
+      <section class="container case-summary" aria-label="Project summary">
+        <dl class="facts">
+          <!-- Add your role and the timeline here, e.g.
+          <div><dt>My role</dt><dd>UX researcher &amp; UI designer</dd></div>
+          <div><dt>Timeline</dt><dd>3 weeks</dd></div>
+          -->
+          <div>
+            <dt>Team</dt>
+            <dd>Che, Goran, Amanda</dd>
           </div>
-          <div class="overview-problem">
-            <h3 class="title-sm">Problem Statement</h3>
-            <p>Tea, coffee, and alcohol tasting enthusiasts find it difficult to
-              remember what they tasted, where they tasted it and what nuances
-              in flavor were experienced; therefore, they experience
-              frustration and option overwhelm.
-            </p>
+          <div>
+            <dt>Tools</dt>
+            <dd>Figma, GitHub, Google Suite, Miro, Zoom</dd>
           </div>
-          <div class="overview-tools">
-            <h3 class="title-sm">Tools Used</h3>
-            <ul>
-              <li>Figma</li>
-              <li>GitHub</li>
-              <li>Google Suite</li>
-              <li>Miro</li>
-              <li>Zoom</li>
-            </ul>
+        </dl>
+
+        <div class="problem-outcome">
+          <div class="statement">
+            <h2 class="statement-label">The problem</h2>
+            <p class="statement-text">Tasting enthusiasts find it hard to remember what they tasted, where, and which flavors stood out, which leads to frustration and option overwhelm.</p>
+          </div>
+          <div class="statement statement-accent">
+            <h2 class="statement-label">The outcome</h2>
+            <p class="statement-text">A tested prototype with manual drink entry and five-star ratings, plus an info site that introduces the app.</p>
           </div>
         </div>
-      </section>
-      <hr>
 
-      <!-- Research -->
-      <section class="section" aria-labelledby="research-title">
-        <h2 class="title-md revealUp" id="research-title">Research</h2>
-        <div class="container case-row">
-          <img src="../images/projects/steward/research-2.png" alt="Survey results chart from Steward user research" class="case-img case-img-h400">
-          <img src="../images/projects/steward/research-3.png" alt="Second survey results chart from Steward user research" class="case-img case-img-h400">
-          <div class="case-text">
-            <p>We surveyed 33 participants about journaling, meditation, and
-              targeted questions about beverage choice and consumption.
-            </p>
-            <p>Users that are already utilizing a form of note-taking app
-              will enjoy journaling about their favorite beverages, their
-              tasting experiences, and sharing those entries with friends
-              and family.
-            </p>
+        <ul class="stats">
+          <li><span class="stat-value">33</span> participants surveyed about journaling, meditation and drink choices</li>
+          <li><span class="stat-value">60.6%</span> already use a digital note-taking app</li>
+          <li><span class="stat-value">65.6%</span> find new drinks through suggestions from family and friends</li>
+        </ul>
+      </section>
+
+      <!-- 01 Research -->
+      <section class="case-section" aria-labelledby="research-title">
+        <div class="prose">
+          <p class="step-label">01 · Research</p>
+          <h2 class="case-section-title" id="research-title">People already take notes, and they trust friends' picks</h2>
+          <p>We surveyed 33 participants about journaling, meditation, and targeted questions about beverage choice and consumption.</p>
+          <blockquote class="insight">Key insight: users who already use a note-taking app will enjoy journaling about their favorite beverages and tasting experiences, and sharing those entries with friends and family.</blockquote>
+        </div>
+        <figure class="figure figure-wide">
+          <div class="figure-grid">
+            <a href="../images/projects/steward/research-2.png" class="zoom figure-panel">
+              <img src="../images/projects/steward/research-2.png" alt="Survey result: 60.6% of users write things down in a digital note-taking app" width="960" height="540" loading="lazy">
+            </a>
+            <a href="../images/projects/steward/research-3.png" class="zoom figure-panel">
+              <img src="../images/projects/steward/research-3.png" alt="Survey result: 65.6% of users took drink suggestions from family and friends" width="960" height="540" loading="lazy">
+            </a>
           </div>
-        </div>
+          <figcaption>Survey results on note-taking habits and how people discover new drinks.</figcaption>
+        </figure>
       </section>
-      <hr>
 
-      <!-- User Persona -->
-      <section class="section" aria-labelledby="persona-title">
-        <h2 class="title-md revealUp" id="persona-title">User Persona</h2>
-        <div class="container case-row">
-          <img src="../images/projects/steward/user-persona.jpg" alt="User persona card for Beth, 32, a tea enthusiast recovering her sense of taste and smell" class="case-img case-img-h500">
-          <p class="case-text">
-            Meet Beth. She's 32 years old. She is in recovery from an illness in
-            which she lost her sense of taste and smell. She enjoys learning
-            about tea and wants to utilize all 5 senses.
-          </p>
+      <!-- 02 Persona -->
+      <section class="case-section" aria-labelledby="persona-title">
+        <div class="prose">
+          <p class="step-label">02 · Persona &amp; storyboard</p>
+          <h2 class="case-section-title" id="persona-title">Meet Beth</h2>
+          <p>Beth is 32 and recovering from an illness that took away her sense of taste and smell. She enjoys learning about tea and wants to engage all five senses again.</p>
         </div>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/steward/user-persona.jpg" class="zoom">
+            <img src="../images/projects/steward/user-persona.jpg" alt="Persona card for Beth with background, personality traits, pain points and goals" width="1136" height="879" loading="lazy">
+          </a>
+          <figcaption>User persona built from our survey findings.</figcaption>
+        </figure>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/steward/storyboard.png" class="zoom">
+            <img src="../images/projects/steward/storyboard.png" alt="Illustrated storyboard of Beth finding and using Steward to rebuild her sense of taste" width="2000" height="1221" loading="lazy">
+          </a>
+          <figcaption>Storyboard of Beth's journey, from losing her sense of taste to journaling with Steward.</figcaption>
+        </figure>
       </section>
-      <hr>
 
-      <!-- Storyboard -->
-      <section class="section" aria-labelledby="storyboard-title">
-        <h2 class="title-md revealUp" id="storyboard-title">Storyboard</h2>
-        <div class="container case-row">
-          <img src="../images/projects/steward/storyboard.png" alt="Illustrated storyboard of a user journaling a drink with the Steward app" class="case-img case-img-h700">
+      <!-- 03 Wireframes -->
+      <section class="case-section" aria-labelledby="wireframes-title">
+        <div class="prose">
+          <p class="step-label">03 · Wireframes</p>
+          <h2 class="case-section-title" id="wireframes-title">From paper sketches to a clickable flow</h2>
+          <p>We started with paper sketches to get a basic idea of the layout, then turned them into a low fidelity wireframe.</p>
         </div>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/steward/paper-sketches.png" class="zoom figure-panel">
+            <img src="../images/projects/steward/paper-sketches.png" alt="Paper sketches of the Steward app screens" width="905" height="345" loading="lazy">
+          </a>
+          <figcaption>Paper sketches of the main screens.</figcaption>
+        </figure>
+        <figure class="figure figure-wide">
+          <a href="../images/projects/steward/wireframe-prototype.png" class="zoom figure-panel">
+            <img src="../images/projects/steward/wireframe-prototype.png" alt="Low fidelity wireframe evolving into the Steward prototype" width="884" height="392" loading="lazy">
+          </a>
+          <figcaption>From low fidelity wireframe to prototype.</figcaption>
+        </figure>
       </section>
-      <hr>
 
-      <!-- Wireframe -->
-      <section class="section" aria-labelledby="wireframe-title">
-        <h2 class="title-md revealUp" id="wireframe-title">Wireframe</h2>
-        <div class="container case-row">
-          <img src="../images/projects/steward/paper-sketches.png" alt="Paper sketches of the Steward app screens" class="case-img case-img-h700">
-          <p class="case-text">
-            We started with some paper sketches to get a basic idea of the layout.
-            From there we did a low fidelity wireframe.
-          </p>
-          <img src="../images/projects/steward/wireframe-prototype.png" alt="Low fidelity wireframe prototype of the Steward app" class="case-img case-img-h700">
+      <!-- 04 Testing -->
+      <section class="case-section" aria-labelledby="testing-title">
+        <div class="prose">
+          <p class="step-label">04 · Testing</p>
+          <h2 class="case-section-title" id="testing-title">Users wanted to add their own drinks</h2>
+          <p>We ran usability and guerrilla testing along with A/B testing. Users clearly wanted an option to manually enter their own drinks, and a five-star rating for each one.</p>
+          <!-- Worth adding: which version won each A/B test, and by how much. -->
         </div>
-      </section>
-      <hr>
-
-      <!-- Testing -->
-      <section class="section" aria-labelledby="testing-title">
-        <h2 class="title-md revealUp" id="testing-title">Testing</h2>
-        <div class="container case-row">
-          <img src="../images/projects/steward/ab-testing-1.png" alt="A/B testing results for the Steward app, first comparison" class="case-img case-img-h700">
-          <p class="case-text">
-            We did usability and guerrilla testing along
-            with A/B testing. Users really did want an option to
-            manually enter in their own drink options and also
-            a five star rating for their drinks.
-          </p>
-          <img src="../images/projects/steward/ab-testing-2.png" alt="A/B testing results for the Steward app, second comparison" class="case-img case-img-h700">
-        </div>
-      </section>
-      <hr>
-
-      <!-- Conclusion -->
-      <section class="section" aria-labelledby="conclusion-title">
-        <h2 class="title-md revealUp" id="conclusion-title">Conclusion</h2>
-        <div class="container case-column">
-          <div class="case-row">
-            <p class="case-text">We were able to successfully create a great prototype using research,
-              testing, wireframing, prototyping, testing and more testing.
-              There's still more that can be iterated on but it was such a great experience
-              to work with such great people on a wonderful app idea.
-            </p>
-            <p class="case-text">
-              We created an info site for our Steward app.
-              Check it out to learn a little more!
-            </p>
+        <figure class="figure figure-wide">
+          <div class="figure-grid">
+            <a href="../images/projects/steward/ab-testing-1.png" class="zoom figure-panel">
+              <img src="../images/projects/steward/ab-testing-1.png" alt="A/B test comparing two versions of the drink menu" width="960" height="540" loading="lazy">
+            </a>
+            <a href="../images/projects/steward/ab-testing-2.png" class="zoom figure-panel">
+              <img src="../images/projects/steward/ab-testing-2.png" alt="A/B test comparing two versions of the journal entry confirmation, one with a five-star rating" width="960" height="540" loading="lazy">
+            </a>
           </div>
-          <div class="case-row">
-            <img src="../images/projects/steward/info-site.png" alt="Home page of the Steward info site" class="case-img case-img-h600 case-img-padded">
-            <a target="_blank" rel="noopener noreferrer" href="https://kapena5.github.io/Group1FinalProject/" class="btn-primary">View Site<span class="visually-hidden"> (opens in a new tab)</span></a>
-          </div>
+          <figcaption>A/B tests of the drink menu and the journal entry confirmation screen.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 05 Reflection -->
+      <section class="case-section" aria-labelledby="reflection-title">
+        <div class="prose">
+          <p class="step-label">05 · Reflection</p>
+          <h2 class="case-section-title" id="reflection-title">What I learned</h2>
+          <p>We created a strong prototype through research, wireframing, prototyping, and testing, then more testing. There's still more to iterate on, but it was a great experience to work with such great people on a wonderful app idea.</p>
+          <p>We also built an info site to introduce Steward.</p>
+          <p><a href="https://kapena5.github.io/Group1FinalProject/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit the Steward info site<span class="visually-hidden"> (opens in a new tab)</span></a></p>
         </div>
+      </section>
+
+      <!-- Next project -->
+      <section class="container next-project-section" aria-label="Next case study">
+        <a href="wild_heart_sanctuary.html" class="next-project">
+          <span class="next-project-media tint-sage">
+            <img src="../images/projects/wild-heart-sanctuary/cover.png" alt="" width="429" height="865" loading="lazy">
+          </span>
+          <span class="next-project-body">
+            <span class="meta-label">Next case study</span>
+            <span class="next-project-title">Wild Heart Sanctuary</span>
+            <span class="next-project-text">Redesigning a mustang sanctuary's website around one clear donation flow.</span>
+          </span>
+          <span class="text-cta" aria-hidden="true">Read case study →</span>
+        </a>
       </section>
     </main>
 
     <!-- Footer -->
-    <footer class="footer">
-      <p>© 2022–<span data-current-year>2026</span> Che Schumacher</p>
+    <footer class="site-footer">
+      <div class="container site-footer-inner">
+        <p>© 2022–<span data-current-year>2026</span> Che Schumacher</p>
+        <ul class="inline-links">
+          <li><a href="mailto:che.schumacher@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/che-schumacher-69677623/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/kapena5?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+    <dialog class="lightbox" aria-label="Enlarged image">
+      <button type="button" class="lightbox-close" aria-label="Close">×</button>
+      <img alt="">
+    </dialog>
+
     <script src="../js/main.js"></script>
   </body>
 </html>

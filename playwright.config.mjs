@@ -11,6 +11,8 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${PORT}`,
     trace: 'off',
+    // Turns off smooth scrolling and transitions so clicks land where Playwright measured.
+    contextOptions: { reducedMotion: 'reduce' },
   },
   projects: [
     { name: 'static', testMatch: /static\.spec\.mjs/ },
